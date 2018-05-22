@@ -1,0 +1,12 @@
+Segue abaixo a lista de comandos que o bot pode fazer (até agora):
+* !bot
+Comando somente para teste, o bot te diz algo e te cita.
+* !iamdublador
+Comando que seta seu cargo para dublador
+* !iamdubladora
+Comando que seta seu cargo para dubladora
+
+Qualquer dúvida ou problemas, você pode registrar sua ocorrência aqui: https://github.com/DyeffersonAz/Robinho-bot/issues
+
+Se você quiser souber programar e quiser me ajudar, crie uma branch desse código e crie um Pull Request aqui: https://github.com/DyeffersonAz/Robinho-bot/pulls
+
